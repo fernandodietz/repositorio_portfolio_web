@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscrição para Evento</title>
+</head>
+<body>
+    <h1>Formulário de Inscrição para Evento</h1>
+    <form action="dados1.php" method="post">
+
+        <div>
+            <h2>Informações Pessoais</h2>
+            <p>
+                Nome completo: <input type="text" name="nome" required size="30" />
+            </p>
+            <p>
+                Email: <input type="email" name="email" required size="30" />
+            </p>
+            <p>
+                Telefone: <input type="tel" name="telefone" required size="30" />
+            </p>
+        </div>
+
+        <div>
+            <h2>Informações do Evento</h2>
+            <p>
+                Data de nascimento: <input type="date" name="nascimento" />
+            </p>
+            <p>
+                Gênero do evento:
+                <select name="genero_evento">
+                    <option value="workshop">Workshop</option>
+                    <option value="palestra">Palestra</option>
+                    <option value="seminario">Seminário</option>
+                </select>
+            </p>
+            <p>
+                Área de interesse:<br/>
+                <input type="checkbox" name="interesse[]" value="programacao" /> Programação<br/>
+                <input type="checkbox" name="interesse[]" value="design" /> Design<br/>
+                <input type="checkbox" name="interesse[]" value="marketing" /> Marketing<br/>
+            </p>
+        </div>
+
+        <div>
+            <input type="submit" value="Enviar" />
+            <input type="reset" value="Cancelar" />
+        </div>
+    </form>
+    <a href="./index.html">Home</a>
+</body>
+</html>
+

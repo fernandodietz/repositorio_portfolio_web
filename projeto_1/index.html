@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Formulário CSS + JS</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <h1 id="titulo">Cadastro de Informações</h1>
+
+  <form method="GET" action="resultado.html">
+    <fieldset>
+      <legend>Informações Pessoais</legend>
+      <label for="nome">Nome:</label>
+      <input type="text" id="nome" name="nome" required><br><br>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required><br><br>
+
+      <label for="telefone">Telefone:</label>
+      <input type="tel" id="telefone" name="telefone"><br><br>
+    </fieldset>
+
+    <fieldset>
+      <legend>Informações Extras</legend>
+      <label for="mensagem">Mensagem:</label><br>
+      <textarea id="mensagem" name="mensagem" rows="4" cols="40"></textarea><br><br>
+
+      <label for="comida">Comida Favorita:</label>
+      <select id="comida" name="comida">
+        <option value="pizza">Pizza</option>
+        <option value="churrasco">Churrasco</option>
+        <option value="bolo">Bolo</option>
+        <option value="lasanha">Lasanha</option>
+      </select>
+    </fieldset>
+
+    <br>
+    <input type="submit" value="Enviar">
+    <input type="reset" value="Limpar">
+  </form>
+
+
+  <script>
+    const titulo = document.getElementById("titulo");
+    titulo.textContent = "Bem-vindo ao Formulário com CSS + JS!";
+
+    const form = document.querySelector("form");
+    form.addEventListener("submit", () => {
+      alert("Formulário enviado com sucesso!");
+    });
+  </script>
+</body>
+<footer class="rodape">
+    <div class="bloco-links">
+        <a href="tags.html">
+         <img src="imagens/project.jpg" alt="TAGS_HTML" class="imagem-link">
+         <p>TAGS_HTML</p>
+         </a>
+        <a href="receitas/listas_culinarias.html">
+         <img src="imagens/recipes.jpg" alt="Receitas" class="imagem-link">
+         <p>Receitas</p>
+     </a>
+</footer>
+</html>

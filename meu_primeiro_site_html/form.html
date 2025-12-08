@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+    <body>
+        <h1>Formulário para contato</h1>
+                <form action="dados1.php" method="post">
+                    <p>
+                        Nome: <input type="text" name="nome" size="30" />
+                     </p>
+                    <p>
+                         Email: <input type="email" name="email" size="30" />
+                    </p>
+                    <p>
+                        Senha: <input type="password" name="senha" size="30" />
+                    </p>
+                    <p>
+                    <input type="checkbox" checked
+                    name="aceite" size="25" />Ativar Proteção de Senha
+                    </p>
+                    <p>
+                        <input type="radio" name="estado" value="solteiro"/>Solteiro<br/>
+                        <input type="radio" name="estado" value="casado"/>Casado<br/>
+                        <input type="radio" name="estado" value="divorciado"/>Divorciado<br/>
+                        <input type="radio" name="estado" value="viuvo"/>Viúvo<br/>
+                    </p>
+                    <p>
+                        <input type="submit" value="Enviar"/>
+                        <input type="reset" value="Cancelar"/>
+                    </p>
+                    <p>
+                        <textarea name="mensagem" rows="4" cols="20">Digite sua mensagem aqui</textarea>
+                    </p>
+                    <p>
+                        <input type="submit" value="Enviar"/>
+                        <input type="reset" value="Cancelar"/>
+                    </p>
+                    <p>
+                        Estado Civil
+                        <select name="estado">
+                            <option value="solteiro">Solteiro</option>
+                            <option value="casado">Casado</option>
+                            <option value="divorciado">Divorciado</option>
+                            <option value="viuvo">Viúvo</option>
+                        </select>
+                    </p>
+                    <p>
+                        <input type="submit" value="Enviar"/>
+                        <input type="reset" value="Cancelar"/>
+                    </p>
+                </form>
+                <a href="./index.html">Home</a>
+    </body>
+    <fieldset>
+        <legend>Infomrações de Contato</legend>
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" name="email">
+
+        <label for="telefone">Telefone:</label>
+        <input type="telefone" id="telefone" name="telefone">
+
+    </fieldset>
+</html>

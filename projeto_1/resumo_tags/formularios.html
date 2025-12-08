@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulários em HTML</title>
+</head>
+<body>
+    <h1>7. Formulários</h1>
+    <hr>
+
+    <h2>&lt;form&gt; → Cria um formulário</h2>
+    <p>Exemplo de uso:</p>
+    <form action="enviar.php" method="post">
+        
+        <h2>&lt;input&gt; → Campo de entrada.</h2>
+        <p>Exemplo de uso:</p>
+        <label for="nome">Seu Nome:</label>
+        <input type="text" id="nome" name="nome" placeholder="Seu nome">
+        <br><br>
+
+        <h2>&lt;textarea&gt; → Área de texto.</h2>
+        <p>Exemplo de uso:</p>
+        <label for="mensagem">Mensagem:</label><br>
+        <textarea name="mensagem" id="mensagem" rows="4" cols="50" placeholder="Digite aqui..."></textarea>
+        <br><br>
+
+        <h2>&lt;select&gt; e &lt;option&gt; → Caixa de seleção.</h2>
+        <p>Exemplo de uso:</p>
+        <label for="curso">Curso:</label>
+        <select name="curso" id="curso">
+            <option value="opcao1">Opção 1</option>
+            <option value="opcao2">Opção 2</option>
+        </select>
+        <br><br>
+
+        <h2>&lt;button&gt; → Botão de envio.</h2>
+        <p>Exemplo de uso:</p>
+        <button type="submit">Enviar</button>
+
+    </form>
+</body>
+</html>

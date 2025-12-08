@@ -1,0 +1,87 @@
+body {
+    background-color: #f9f9f9;
+    font-family: Arial, sans-serif;
+    text-align: center;
+  }
+  
+  h1 {
+    color: darkblue;
+    text-shadow: 1px 1px 4px gray;
+  }
+  
+  form {
+    background-color: #fff;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px auto;
+    width: 400px;
+    text-align: left;
+  }
+  
+  fieldset {
+    border: 1px solid #aaa;
+    margin-bottom: 15px;
+    padding: 10px;
+  }
+  
+  legend {
+    font-weight: bold;
+    color: darkgreen;
+  }
+  
+  label {
+    display: inline-block;
+    width: 100px;
+  }
+  
+  input, textarea, select {
+    border: 1px solid #888;
+    border-radius: 5px;
+    padding: 5px;
+    width: 250px;
+  }
+
+  .rodape {
+    background-color: #000;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+    margin-top: 40px;
+  }
+  
+  .links-rodape a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    font-size: 16px;
+  }
+  
+  .links-rodape a:hover {
+    text-decoration: underline;
+  }
+
+  .bloco-links {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 30px;
+  }
+  
+  .bloco-links a {
+    text-align: center;
+    text-decoration: none;
+    color: #fff;
+  }
+  
+  .imagem-link {
+    width: 100px;
+    height: auto;
+    border-radius: 8px;
+    transition: transform 0.3s;
+  }
+  
+  .imagem-link:hover {
+    transform: scale(1.05);
+  }
